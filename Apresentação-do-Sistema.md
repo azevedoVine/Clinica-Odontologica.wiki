@@ -1,0 +1,1 @@
+O sistema que será desenvolvido, consiste em um site para uma clínica odontológica, com o objetivo de proporcionar, tanto para o paciente como para os profissionais do estabelecimento uma maior facilidade na hora de gerenciar seus agendamentos e procedimentos.
