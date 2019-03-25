@@ -1,1 +1,1 @@
-![](https://github.com/azevedoVine/Clinica-Odontologica/blob/master/cro.png)
+;
