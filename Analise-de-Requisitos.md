@@ -1,1 +1,1 @@
-https://github.com/azevedoVine/Clinica-Odontologica/blob/master/Levantamento%20de%20Requisitos.odt
+https://github.com/azevedoVine/Clinica-Odontologica/blob/master/odt/Levantamento%20de%20Requisitos.odt
