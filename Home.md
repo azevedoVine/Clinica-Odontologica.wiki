@@ -1,1 +1,1 @@
-Bem Vindo a Clinica Odontológica
+O presente sistema foi desenvolvido em forma de trabalho para a disciplina de Desenvolvimento de Aplicações Web II do curso de Informática para Internet, ofertado pelo Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense (IFSul) câmpus Santana do Livramento.
